@@ -47,3 +47,4 @@ Files
 - `requirements.txt`: Python dependencies.
 
 If you want help preparing `poses.json` from a SLAM/visual-odometry output, tell me the tool you used and I can add a small converter.
+
